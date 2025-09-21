@@ -1,9 +1,10 @@
-import logo from './logo.svg';
 import './App.css';
+import {StoreItems} from './components/StoreItems ';
 
 function App() {
   return (
-    <div>
+    <div className='MyStore'>
+      <StoreItems/>
     </div>
   );
 }
